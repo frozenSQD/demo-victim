@@ -6,6 +6,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: frozenSQD/demo-action@v1
+      - uses: frozenSQD/demo-action@8801887a74ea385c7510610f1e76e57c82dc93f9  # v1 (honest)
         env:
           DEMO_SECRET: ${{ secrets.DEMO_SECRET }}
